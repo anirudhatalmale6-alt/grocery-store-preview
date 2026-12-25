@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Sunrise Mart - Groceries, Personal Care &amp; Household | Preview</title>
+<meta name="description" content="Fresh groceries, personal care and household essentials at everyday low prices. See this week's offers, opening hours and directions.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --sun:#FFD21F; --sun-2:#FFE873; --red:#E5322D; --red-d:#B81F1B;
+  --green:#1FA34A; --green-l:#E3F7E8; --pink:#E8327C; --pink-l:#FDE6EF;
+  --blue:#1E6FD9; --blue-l:#E4EFFC; --orange:#FF7A1A;
+  --ink:#1B1F3B; --muted:#5B6075; --paper:#FFFDF5; --line:#EFE7CF;
+  --r:18px; --shadow:0 8px 24px rgba(27,31,59,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:Poppins,system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.5;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3,.display{font-family:"Baloo 2",Poppins,sans-serif;line-height:1.05;letter-spacing:-.01em}
+.wrap{width:min(1180px,92%);margin-inline:auto}
+.emoji{font-family:"Noto Color Emoji","Apple Color Emoji","Segoe UI Emoji",sans-serif;line-height:1}
+
+/* ---------- top ticker ---------- */
+.ticker{background:var(--red);color:#fff;font-weight:600;font-size:.88rem;overflow:hidden;white-space:nowrap}
+.ticker .track{display:inline-flex;gap:48px;padding:8px 0;animation:tick 32s linear infinite}
+.ticker span::before{content:"★";color:var(--sun);margin-right:10px}
+@keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.ticker .track{animation:none}}
+
+/* ---------- header ---------- */
+header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:4px solid var(--sun);box-shadow:0 2px 10px rgba(0,0,0,.05)}
+.nav{display:flex;align-items:center;gap:20px;height:72px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo-mark{width:46px;height:46px;border-radius:14px;background:var(--sun);display:grid;place-items:center;box-shadow:inset 0 -4px 0 rgba(0,0,0,.12)}
+.logo-text{font-family:"Baloo 2";font-weight:800;font-size:1.55rem;line-height:.9;color:var(--red)}
+.logo-text small{display:block;font-family:Poppins;font-weight:600;font-size:.62rem;letter-spacing:.14em;color:var(--green);text-transform:uppercase;margin-top:3px}
+.nav ul{display:flex;gap:6px;list-style:none;margin-left:auto}
+.nav ul a{text-decoration:none;font-weight:600;font-size:.95rem;padding:8px 14px;border-radius:999px}
+.nav ul a:hover{background:var(--sun-2)}
+.open-pill{display:inline-flex;align-items:center;gap:8px;font-size:.82rem;font-weight:600;padding:6px 12px;border-radius:999px;background:var(--green-l);color:var(--green)}
+.open-pill i{width:9px;height:9px;border-radius:50%;background:currentColor;box-shadow:0 0 0 3px rgba(31,163,74,.2)}
+.open-pill.closed{background:#FDE7E6;color:var(--red)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:700;text-decoration:none;border-radius:999px;padding:12px 22px;border:0;cursor:pointer;font-size:1rem;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-red{background:var(--red);color:#fff;box-shadow:0 5px 0 var(--red-d)}
+.btn-white{background:#fff;color:var(--ink);box-shadow:0 5px 0 rgba(0,0,0,.15)}
+.btn-green{background:var(--green);color:#fff;box-shadow:0 5px 0 #13793A}
+.nav .btn{padding:10px 18px;font-size:.92rem}
+
+/* ---------- hero ---------- */
+.hero{position:relative;background:var(--sun);overflow:hidden;border-bottom:6px dashed var(--red)}
+.hero::before{content:"";position:absolute;inset:0;background:repeating-conic-gradient(from 0deg at 72% 50%,rgba(255,255,255,.28) 0 10deg,transparent 10deg 20deg);pointer-events:none}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center;padding:56px 0 64px}
+.kicker{display:inline-block;background:var(--ink);color:var(--sun);font-weight:700;font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;padding:6px 14px;border-radius:8px;transform:rotate(-2deg)}
+.hero h1{font-size:clamp(2.8rem,7vw,5.4rem);font-weight:800;color:var(--red);margin:18px 0 6px;text-shadow:3px 3px 0 #fff}
+.hero h1 span{color:var(--ink);display:block;font-size:.55em;text-shadow:none}
+.hero p.lead{font-size:1.12rem;font-weight:500;max-width:520px;margin-bottom:26px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:14px}
+.hero-art{position:relative;aspect-ratio:1/1;max-width:460px;justify-self:center;width:100%}
+.basket{position:absolute;inset:8%;border-radius:50%;background:#fff;box-shadow:0 18px 0 rgba(0,0,0,.08),var(--shadow);display:grid;place-items:center}
+.basket .emoji{font-size:clamp(5rem,12vw,8.5rem)}
+.float{position:absolute;font-size:clamp(2.2rem,5vw,3.4rem);filter:drop-shadow(0 6px 6px rgba(0,0,0,.15));animation:bob 4s ease-in-out infinite}
+.float:nth-child(2){top:2%;left:10%}
+.float:nth-child(3){top:6%;right:6%;animation-delay:-1s}
+.float:nth-child(4){bottom:8%;left:2%;animation-delay:-2s}
+.float:nth-child(5){bottom:2%;right:18%;animation-delay:-3s}
+.float:nth-child(6){top:44%;right:-2%;animation-delay:-1.5s}
+@keyframes bob{50%{transform:translateY(-10px) rotate(4deg)}}
+.burst{position:absolute;top:-2%;left:34%;width:128px;height:128px;display:grid;place-items:center;text-align:center;color:#fff;font-family:"Baloo 2";font-weight:800;line-height:.9;transform:rotate(-12deg);z-index:2}
+.burst::before{content:"";position:absolute;inset:0;background:var(--red);clip-path:polygon(50% 0,61% 13%,77% 6%,80% 22%,96% 24%,90% 39%,100% 50%,90% 61%,96% 76%,80% 78%,77% 94%,61% 87%,50% 100%,39% 87%,23% 94%,20% 78%,4% 76%,10% 61%,0 50%,10% 39%,4% 24%,20% 22%,23% 6%,39% 13%);z-index:-1}
+.burst b{font-size:2.6rem;display:block}
+.burst small{font-size:.95rem}
+
+/* ---------- promo strip ---------- */
+.promos{margin-top:-34px;position:relative;z-index:3}
+.promos .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.promo{border-radius:var(--r);padding:22px 22px 20px;color:#fff;display:flex;gap:16px;align-items:center;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.promo .emoji{font-size:2.8rem;background:rgba(255,255,255,.2);border-radius:16px;width:68px;height:68px;display:grid;place-items:center;flex:none}
+.promo h3{font-size:1.55rem;font-weight:800}
+.promo p{font-size:.9rem;opacity:.95}
+.p1{background:var(--green)} .p2{background:var(--pink)} .p3{background:var(--blue)}
+.promo::after{content:"";position:absolute;right:-30px;top:-30px;width:110px;height:110px;border-radius:50%;background:rgba(255,255,255,.12)}
+
+/* ---------- sections ---------- */
+section{padding:72px 0}
+.sec-head{text-align:center;margin-bottom:38px}
+.sec-head .tag{display:inline-block;font-weight:700;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--red);background:#FDE7E6;padding:5px 12px;border-radius:999px}
+.sec-head h2{font-size:clamp(2rem,4.5vw,3rem);font-weight:800;margin-top:10px}
+.sec-head h2 em{font-style:normal;color:var(--red);background:linear-gradient(transparent 62%,var(--sun-2) 62%)}
+.sec-head p{color:var(--muted);max-width:560px;margin:8px auto 0}
+
+/* departments */
+.depts{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.dept{border-radius:24px;padding:28px 26px 26px;position:relative;overflow:hidden;border:3px solid transparent}
+.dept .icon{width:84px;height:84px;border-radius:22px;display:grid;place-items:center;font-size:3rem;color:#fff;margin-bottom:18px;box-shadow:0 6px 0 rgba(0,0,0,.12)}
+.dept h3{font-size:1.9rem;font-weight:800}
+.dept p{color:var(--muted);margin:6px 0 16px;font-size:.95rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.chips span{background:#fff;border-radius:999px;padding:5px 12px;font-size:.82rem;font-weight:600;box-shadow:0 2px 0 rgba(0,0,0,.06)}
+.dept a.more{font-weight:700;text-decoration:none;display:inline-flex;gap:6px}
+.dept .big{position:absolute;right:-18px;bottom:-24px;font-size:8rem;opacity:.16;transform:rotate(-14deg)}
+.d-food{background:var(--green-l);border-color:#BDEBC9} .d-food .icon{background:var(--green)} .d-food a.more,.d-food h3{color:#13793A}
+.d-personal{background:var(--pink-l);border-color:#F7C3D8} .d-personal .icon{background:var(--pink)} .d-personal a.more,.d-personal h3{color:#B71F5C}
+.d-house{background:var(--blue-l);border-color:#C3DAF7} .d-house .icon{background:var(--blue)} .d-house a.more,.d-house h3{color:#1456AE}
+
+/* offers */
+#offers{background:#fff;border-block:3px solid var(--line);position:relative}
+.filters{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-bottom:30px}
+.filters button{font:600 .92rem Poppins;border:2px solid var(--ink);background:#fff;color:var(--ink);border-radius:999px;padding:8px 18px;cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--ink);color:var(--sun)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{background:var(--paper);border:2px solid var(--line);border-radius:var(--r);padding:16px;position:relative;display:flex;flex-direction:column;transition:transform .15s,box-shadow .15s}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.card .pic{aspect-ratio:4/3;border-radius:14px;display:grid;place-items:center;font-size:4.2rem;margin-bottom:12px}
+.card[data-dept=food] .pic{background:var(--green-l)}
+.card[data-dept=personal] .pic{background:var(--pink-l)}
+.card[data-dept=household] .pic{background:var(--blue-l)}
+.card .off{position:absolute;top:10px;right:10px;width:58px;height:58px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;text-align:center;font:800 1.05rem/0.9 "Baloo 2";transform:rotate(10deg);box-shadow:0 3px 0 var(--red-d)}
+.card .off small{display:block;font-size:.7rem}
+.card .ribbon{position:absolute;top:14px;left:-4px;background:var(--sun);font-size:.68rem;font-weight:700;letter-spacing:.06em;padding:3px 10px;border-radius:0 6px 6px 0;box-shadow:0 2px 0 rgba(0,0,0,.1)}
+.card h3{font-family:Poppins;font-size:1rem;font-weight:600;line-height:1.3}
+.card .size{color:var(--muted);font-size:.82rem}
+.prices{display:flex;align-items:baseline;gap:10px;margin-top:auto;padding-top:10px}
+.prices .now{font:800 1.8rem "Baloo 2";color:var(--red)}
+.prices s{color:var(--muted);font-size:.9rem}
+.save{font-size:.78rem;font-weight:700;color:var(--green)}
+.valid{text-align:center;margin-top:24px;font-size:.88rem;color:var(--muted)}
+
+/* why us */
+.why{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.why div{background:#fff;border-radius:var(--r);padding:22px;text-align:center;border:2px dashed var(--line)}
+.why .emoji{font-size:2.4rem;display:block;margin-bottom:8px}
+.why h3{font-size:1.25rem}
+.why p{font-size:.88rem;color:var(--muted)}
+
+/* visit */
+#visit{background:var(--ink);color:#fff;position:relative}
+#visit .sec-head h2{color:#fff}
+#visit .sec-head p{color:#C9CBE0}
+#visit .sec-head .tag{background:var(--sun);color:var(--ink)}
+.visit{display:grid;grid-template-columns:1fr 1.25fr;gap:24px;align-items:stretch}
+.info{display:grid;gap:18px}
+.box{background:#fff;color:var(--ink);border-radius:var(--r);padding:22px 24px}
+.box h3{font-size:1.35rem;display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.box h3 .emoji{font-size:1.5rem}
+.box address{font-style:normal;font-weight:500;margin-bottom:14px}
+.box .row{display:flex;flex-wrap:wrap;gap:10px}
+.hours{width:100%;border-collapse:collapse;font-size:.95rem}
+.hours td{padding:7px 4px;border-bottom:1px dashed var(--line)}
+.hours td:last-child{text-align:right;font-weight:600}
+.hours tr.today td{background:var(--sun-2);font-weight:700}
+.hours tr.today td:first-child{border-radius:8px 0 0 8px;padding-left:10px}
+.hours tr.today td:last-child{border-radius:0 8px 8px 0;padding-right:10px}
+.phone-big{font:800 2rem "Baloo 2";color:var(--red);text-decoration:none;display:block;margin-bottom:12px}
+.map{border-radius:var(--r);overflow:hidden;border:6px solid var(--sun);min-height:420px;background:#ddd}
+.map iframe{width:100%;height:100%;min-height:420px;border:0;display:block}
+
+footer{background:#12152B;color:#A9ACC6;font-size:.88rem;padding:28px 0 90px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+footer a{color:#fff}
+
+/* sticky mobile bar */
+.mbar{display:none}
+.logo-text{white-space:nowrap}
+@media (max-width:980px){
+  .hero .wrap{grid-template-columns:1fr;text-align:center;padding-top:36px}
+  .hero p.lead{margin-inline:auto}
+  .hero .ctas{justify-content:center}
+  .hero-art{max-width:340px;order:-1}
+  .promos .wrap,.depts{grid-template-columns:1fr}
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .why{grid-template-columns:repeat(2,1fr)}
+  .visit{grid-template-columns:1fr}
+  .nav ul{display:none}
+  .nav .open-pill{margin-left:auto}
+}
+@media (max-width:640px){
+  .nav .btn{display:none}
+  .nav{gap:10px;height:64px}
+  .logo-mark{width:40px;height:40px}
+  .logo-text{font-size:1.3rem}
+  .open-pill{font-size:.72rem;padding:5px 10px;white-space:nowrap}
+  .open-pill .long{display:none}
+  .hero-art{max-width:250px}
+  .burst{width:100px;height:100px;left:30%}
+  .burst b{font-size:2rem}
+  .hero h1{margin-top:12px}
+  .promos .wrap{gap:10px}
+  .promo{padding:14px 16px}
+  .promo .emoji{width:52px;height:52px;font-size:2.1rem}
+  .promo h3{font-size:1.3rem}
+  .promo p{font-size:.82rem}
+  .dept .icon{width:64px;height:64px;font-size:2.3rem;margin-bottom:12px}
+  .grid{gap:12px}
+  .card{padding:12px}
+  .card .pic{font-size:3.2rem}
+  .card .off{width:50px;height:50px;font-size:.95rem}
+  .prices .now{font-size:1.5rem}
+  section{padding:56px 0}
+  .mbar{display:grid;grid-template-columns:repeat(3,1fr);position:fixed;left:0;right:0;bottom:0;z-index:60;background:#fff;border-top:3px solid var(--sun);box-shadow:0 -4px 14px rgba(0,0,0,.08)}
+  .mbar a{display:flex;flex-direction:column;align-items:center;gap:2px;padding:9px 0 11px;text-decoration:none;font-size:.75rem;font-weight:700}
+  .mbar a .emoji{font-size:1.35rem}
+  .mbar a:first-child{background:var(--red);color:#fff}
+}
+.preview-note{background:var(--ink);color:var(--sun);text-align:center;font-size:.8rem;padding:6px 10px}
+</style>
+</head>
+<body>
+
+<div class="preview-note">Design preview - store name, address, phone, hours and offers are sample text and will be replaced with your real details.</div>
+
+<div class="ticker" aria-label="Store announcements">
+  <div class="track">
+    <span>Mega Savings Week - up to 50% off</span><span>Free home delivery on orders above ₹999</span><span>Fresh fruits &amp; vegetables every morning</span><span>Buy 1 Get 1 on selected shampoos</span><span>Open 7 days a week</span>
+    <span>Mega Savings Week - up to 50% off</span><span>Free home delivery on orders above ₹999</span><span>Fresh fruits &amp; vegetables every morning</span><span>Buy 1 Get 1 on selected shampoos</span><span>Open 7 days a week</span>
+  </div>
+</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="Sunrise Mart home">
+      <span class="logo-mark emoji" aria-hidden="true">🛒</span>
+      <span class="logo-text">Sunrise Mart<small>Groceries &amp; more</small></span>
+    </a>
+    <ul>
+      <li><a href="#offers">Offers</a></li>
+      <li><a href="#departments">Departments</a></li>
+      <li><a href="#visit">Visit Us</a></li>
+    </ul>
+    <span class="open-pill" id="openPill"><i></i><span>Open now</span></span>
+    <a class="btn btn-red js-call" href="tel:+919876543210"><span class="emoji">📞</span> Call Store</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding:0">
+  <div class="wrap">
+    <div>
+      <span class="kicker">This week only</span>
+      <h1>Mega Savings<span>on everything you need, every day</span></h1>
+      <p class="lead">Fresh food, personal care and household essentials - all under one roof at prices that make you smile.</p>
+      <div class="ctas">
+        <a class="btn btn-red" href="#offers">See this week's offers</a>
+        <a class="btn btn-white" href="#visit"><span class="emoji">📍</span> Find the store</a>
+      </div>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="basket"><span class="emoji">🛒</span></div>
+      <span class="float emoji">🍎</span>
+      <span class="float emoji">🥦</span>
+      <span class="float emoji">🧴</span>
+      <span class="float emoji">🧺</span>
+      <span class="float emoji">🍞</span>
+      <div class="burst"><div><small>UP TO</small><b>50%</b><small>OFF</small></div></div>
+    </div>
+  </div>
+</section>
+
+<div class="promos">
+  <div class="wrap">
+    <div class="promo p1"><span class="emoji">🥬</span><div><h3>Fresh Daily</h3><p>Farm-fresh fruits &amp; veggies every morning</p></div></div>
+    <div class="promo p2"><span class="emoji">🎁</span><div><h3>Buy 1 Get 1</h3><p>On selected personal care brands</p></div></div>
+    <div class="promo p3"><span class="emoji">🚚</span><div><h3>Free Delivery</h3><p>On orders above ₹999 within 5 km</p></div></div>
+  </div>
+</div>
+
+<section id="departments">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">Shop by department</span>
+      <h2>Everything for your <em>home</em></h2>
+      <p>Three big departments, thousands of products, one easy trip.</p>
+    </div>
+    <div class="depts">
+      <article class="dept d-food">
+        <div class="icon emoji">🥗</div>
+        <h3>Food</h3>
+        <p>Staples, fresh produce, snacks, dairy and beverages for the whole family.</p>
+        <div class="chips"><span>Fruits &amp; Vegetables</span><span>Rice &amp; Atta</span><span>Dals &amp; Pulses</span><span>Oils &amp; Ghee</span><span>Snacks</span><span>Dairy</span><span>Beverages</span></div>
+        <a class="more" href="#offers" data-go="food">See food offers →</a>
+        <span class="big emoji" aria-hidden="true">🍎</span>
+      </article>
+      <article class="dept d-personal">
+        <div class="icon emoji">🧴</div>
+        <h3>Personal Care</h3>
+        <p>Top brands in skin, hair and oral care, plus baby and wellness products.</p>
+        <div class="chips"><span>Hair Care</span><span>Skin Care</span><span>Bath &amp; Body</span><span>Oral Care</span><span>Baby Care</span><span>Grooming</span></div>
+        <a class="more" href="#offers" data-go="personal">See personal care offers →</a>
+        <span class="big emoji" aria-hidden="true">🧼</span>
+      </article>
+      <article class="dept d-house">
+        <div class="icon emoji">🧽</div>
+        <h3>Household Care</h3>
+        <p>Detergents, cleaners and everyday essentials that keep your home sparkling.</p>
+        <div class="chips"><span>Detergents</span><span>Dishwash</span><span>Floor Cleaners</span><span>Fresheners</span><span>Pooja Needs</span><span>Kitchen Rolls</span></div>
+        <a class="more" href="#offers" data-go="household">See household offers →</a>
+        <span class="big emoji" aria-hidden="true">🧺</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="offers">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">Hot deals</span>
+      <h2>This week's <em>offers</em></h2>
+      <p>Grab them before they're gone - prices valid in store while stocks last.</p>
+    </div>
+    <div class="filters" role="group" aria-label="Filter offers">
+      <button type="button" data-f="all" aria-pressed="true">All offers</button>
+      <button type="button" data-f="food" aria-pressed="false">Food</button>
+      <button type="button" data-f="personal" aria-pressed="false">Personal Care</button>
+      <button type="button" data-f="household" aria-pressed="false">Household Care</button>
+    </div>
+    <div class="grid" id="offerGrid"></div>
+    <p class="valid" id="validTill"></p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="why">
+      <div><span class="emoji">💰</span><h3>Lowest Prices</h3><p>Everyday low prices plus weekly deals</p></div>
+      <div><span class="emoji">🌿</span><h3>Always Fresh</h3><p>New stock of produce every morning</p></div>
+      <div><span class="emoji">🅿️</span><h3>Easy Parking</h3><p>Free parking right outside the store</p></div>
+      <div><span class="emoji">💳</span><h3>All Payments</h3><p>Cash, cards and UPI accepted</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="visit">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">Visit us</span>
+      <h2>Come say hello!</h2>
+      <p>We're easy to find and open seven days a week.</p>
+    </div>
+    <div class="visit">
+      <div class="info">
+        <div class="box">
+          <h3><span class="emoji">📍</span> Store address</h3>
+          <address>Sunrise Mart<br>Shop 12, Main Market Road,<br>Connaught Place, New Delhi 110001</address>
+          <div class="row">
+            <a class="btn btn-green" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Connaught+Place+New+Delhi">Get directions</a>
+          </div>
+        </div>
+        <div class="box">
+          <h3><span class="emoji">🕘</span> Opening hours</h3>
+          <table class="hours" id="hoursTable"></table>
+        </div>
+        <div class="box">
+          <h3><span class="emoji">📞</span> Call or WhatsApp</h3>
+          <a class="phone-big js-call js-phone" href="tel:+919876543210">+91 98765 43210</a>
+          <div class="row">
+            <a class="btn btn-red js-call" href="tel:+919876543210">Call now</a>
+            <a class="btn btn-green" id="waBtn" target="_blank" rel="noopener" href="https://wa.me/919876543210">WhatsApp</a>
+          </div>
+        </div>
+      </div>
+      <div class="map">
+        <iframe title="Store location map" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          src="https://maps.google.com/maps?q=Connaught+Place,+New+Delhi&z=16&output=embed"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Sunrise Mart. All rights reserved.</span>
+    <span><a href="#offers">Offers</a> · <a href="#departments">Departments</a> · <a href="#visit">Visit Us</a></span>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Quick actions">
+  <a class="js-call" href="tel:+919876543210"><span class="emoji">📞</span>Call</a>
+  <a href="https://www.google.com/maps/dir/?api=1&destination=Connaught+Place+New+Delhi" target="_blank" rel="noopener"><span class="emoji">📍</span>Directions</a>
+  <a href="#offers"><span class="emoji">🏷️</span>Offers</a>
+</nav>
+
+<script src="offers.js"></script>
+<script>
+(function(){
+  var O = window.STORE_OFFERS || {items:[]}, S = window.STORE_INFO || {};
+  var grid = document.getElementById('offerGrid');
+  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+  function pic(p){return /\.(png|jpe?g|webp|svg)$/i.test(p)?'<img src="'+esc(p)+'" alt="" loading="lazy">':'<span class="emoji">'+esc(p)+'</span>';}
+  grid.innerHTML = O.items.map(function(it){
+    var pct = Math.round((1 - it.price/it.mrp)*100);
+    return '<article class="card" data-dept="'+esc(it.dept)+'">'+
+      (it.tag?'<span class="ribbon">'+esc(it.tag)+'</span>':'')+
+      '<span class="off">'+pct+'%<small>OFF</small></span>'+
+      '<div class="pic">'+pic(it.pic)+'</div>'+
+      '<h3>'+esc(it.name)+'</h3><span class="size">'+esc(it.size)+'</span>'+
+      '<div class="prices"><span class="now">₹'+it.price+'</span><s>₹'+it.mrp+'</s></div>'+
+      '<span class="save">You save ₹'+(it.mrp-it.price)+'</span></article>';
+  }).join('');
+  if(O.validTill) document.getElementById('validTill').textContent = 'Offers valid till '+O.validTill+'. Prices in store may vary slightly.';
+
+  var btns = document.querySelectorAll('.filters button');
+  function filter(f){
+    btns.forEach(function(b){b.setAttribute('aria-pressed', b.dataset.f===f);});
+    grid.querySelectorAll('.card').forEach(function(c){c.style.display=(f==='all'||c.dataset.dept===f)?'':'none';});
+  }
+  btns.forEach(function(b){b.addEventListener('click',function(){filter(b.dataset.f);});});
+  document.querySelectorAll('[data-go]').forEach(function(a){a.addEventListener('click',function(){filter(a.dataset.go);});});
+
+  // phone
+  if(S.phone){
+    var tel='tel:'+S.phone.replace(/[^+\d]/g,'');
+    document.querySelectorAll('.js-call').forEach(function(a){a.href=tel;});
+    document.querySelectorAll('.js-phone').forEach(function(a){a.textContent=S.phone;});
+  }
+  if(S.whatsapp) document.getElementById('waBtn').href='https://wa.me/'+S.whatsapp;
+
+  // hours + open now
+  var names=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+  function fmt(t){var h=+t.split(':')[0],m=t.split(':')[1];var ap=h>=12?'PM':'AM';h=h%12||12;return h+':'+m+' '+ap;}
+  var now=new Date(), d=now.getDay(), mins=now.getHours()*60+now.getMinutes();
+  var hrs=(S.hours||[]).slice().sort(function(a,b){return ((a.day+6)%7)-((b.day+6)%7);});
+  document.getElementById('hoursTable').innerHTML = hrs.map(function(h){
+    return '<tr'+(h.day===d?' class="today"':'')+'><td>'+names[h.day]+(h.day===d?' (today)':'')+'</td><td>'+(h.closed?'Closed':fmt(h.open)+' - '+fmt(h.close))+'</td></tr>';
+  }).join('');
+  var t=(S.hours||[]).filter(function(h){return h.day===d;})[0], pill=document.getElementById('openPill');
+  function toM(s){return +s.split(':')[0]*60 + +s.split(':')[1];}
+  if(t && !t.closed){
+    if(mins>=toM(t.open)&&mins<toM(t.close)) pill.lastChild.innerHTML='Open now<span class="long"> · till '+fmt(t.close)+'</span>';
+    else { pill.classList.add('closed'); pill.lastChild.textContent = mins<toM(t.open)?'Opens '+fmt(t.open):'Closed now'; }
+  } else if(t){ pill.classList.add('closed'); pill.lastChild.textContent='Closed today'; }
+})();
+</script>
+</body>
+</html>
